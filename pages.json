@@ -1,0 +1,268 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/login",
+			"style": {
+				"navigationBarTitleText": "三赢兴仓库管理",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/index/upgrade",
+			"style": {
+				"navigationBarTitleText": "版本更新"
+			}
+		},
+		{
+			"path": "pages/index/main",
+			"style": {
+				"navigationBarTitleText": "主菜单",
+				"enablePullDownRefresh": true,
+				"navigationStyle": "custom" // 关键：启用自定义导航栏
+			}
+		},
+		{
+			"path": "pages/index/settings",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/index/list",
+			"style": {
+				"navigationBarTitleText": "列表"
+			}
+		},
+		{
+			"path": "pages/item/search/search",
+			"style": {
+				"navigationBarTitleText": "查询"
+			}
+		},
+		{
+			"path": "pages/item/receive_goods/index",
+			"style": {
+				"navigationBarTitleText": "收货"
+				// "enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/item/receive_goods/scan",
+			"style": {
+				"navigationBarTitleText": "收货扫描"
+			}
+		},
+		{
+			"path": "pages/item/iqc/index",
+			"style": {
+				"navigationBarTitleText": "IQC"
+			}
+		},
+		{
+			"path": "pages/item/iqc/detail",
+			"style": {
+				"navigationBarTitleText": "IQC明细"
+			}
+		},
+		{
+			"path": "pages/item/iqc/inspect",
+			"style": {
+				"navigationBarTitleText": "IQC检验"
+			}
+		},
+		{
+			"path": "pages/item/stock_in/index",
+			"style": {
+				"navigationBarTitleText": "入库"
+			}
+		},
+		{
+			"path": "pages/item/stock_in/scan",
+			"style": {
+				"navigationBarTitleText": "入库扫描"
+			}
+		},
+		{
+			"path": "pages/item/stock_out/index",
+			"style": {
+				"navigationBarTitleText": "出库"
+			}
+		},
+		{
+			"path": "pages/item/stock_out/scan",
+			"style": {
+				"navigationBarTitleText": "出库扫描"
+			}
+		},
+		{
+			"path": "pages/item/take_stock/index",
+			"style": {
+				"navigationBarTitleText": "盘点"
+			}
+		},
+		{
+			"path": "pages/item/take_stock/location",
+			"style": {
+				"navigationBarTitleText": "库位盘点"
+			}
+		},
+		{
+			"path": "pages/item/move/index",
+			"style": {
+				"navigationBarTitleText": "移库"
+			}
+		},
+		{
+			"path": "pages/item/transfer/index",
+			"style": {
+				"navigationBarTitleText": "调拨"
+			}
+		},
+		{
+			"path": "pages/item/transfer/transfer_out_scan",
+			"style": {
+				"navigationBarTitleText": "调出扫描"
+			}
+		},
+		{
+			"path": "pages/item/transfer/transfer_in_scan",
+			"style": {
+				"navigationBarTitleText": "调入扫描"
+			}
+		},
+		{
+			"path": "pages/item/cross_transfer/index",
+			"style": {
+				"navigationBarTitleText": "跨组织调拨"
+			}
+		},
+		{
+			"path": "pages/item/box/index",
+			"style": {
+				"navigationBarTitleText": "周转箱"
+			}
+		},
+		{
+			"path": "pages/item/internal_materials/index",
+			"style": {
+				"navigationBarTitleText": "内部交货单"
+			}
+		},
+		{
+			"path": "pages/item/internal_materials/scan",
+			"style": {
+				"navigationBarTitleText": "新增内部料"
+			}
+		},
+		{
+			"path": "pages/product/search/index",
+			"style": {
+				"navigationBarTitleText": "查询"
+			}
+		},
+		{
+			"path": "pages/product/stock_in/index",
+			"style": {
+				"navigationBarTitleText": "入库"
+			}
+		},
+		{
+			"path": "pages/product/stock_in/scan",
+			"style": {
+				"navigationBarTitleText": "入库扫描"
+			}
+		},
+		{
+			"path": "pages/product/stock_out/index",
+			"style": {
+				"navigationBarTitleText": "出库"
+			}
+		},
+		{
+			"path": "pages/product/stock_out/scan",
+			"style": {
+				"navigationBarTitleText": "出库扫描"
+			}
+		},
+		{
+			"path": "pages/product/inventory/index",
+			"style": {
+				"navigationBarTitleText": "盘点"
+			}
+		},
+		{
+			"path": "pages/product/inventory/location",
+			"style": {
+				"navigationBarTitleText": "库位盘点"
+			}
+		},
+		{
+			"path": "pages/product/check/pack",
+			"style": {
+				"navigationBarTitleText": "包装检验"
+			}
+		},
+		{
+			"path": "pages/product/check/laz",
+			"style": {
+				"navigationBarTitleText": "LAZ检验"
+			}
+		},
+		{
+			"path": "pages/product/check/transport",
+			"style": {
+				"navigationBarTitleText": "物流单检验"
+			}
+		},
+		{
+			"path": "pages/product/move/index",
+			"style": {
+				"navigationBarTitleText": "移库"
+			}
+		},
+		{
+			"path": "pages/product/transfer/index",
+			"style": {
+				"navigationBarTitleText": "调拨"
+			}
+		},
+		{
+			"path": "pages/product/transfer/transfer_out_scan",
+			"style": {
+				"navigationBarTitleText": "调出扫描"
+			}
+		},
+		{
+			"path": "pages/product/transfer/transfer_in_scan",
+			"style": {
+				"navigationBarTitleText": "调入扫描"
+			}
+		},
+		{
+			"path": "pages/product/assets_inventory/index",
+			"style": {
+				"navigationBarTitleText": "资产盘点"
+			}
+		},
+		{
+			"path": "pages/product/pack/index",
+			"style": {
+				"navigationBarTitleText": "包装"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			// uni-ui 规则如下配置
+			"^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+		}
+	}
+}
